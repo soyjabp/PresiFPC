@@ -1,0 +1,188 @@
+
+/* CONTENEDOR PRINCIPAL */
+.seccion-taquilla {
+  background: linear-gradient(145deg, #17231f, #101713);
+  border: 1px solid #30483b;
+  border-radius: 16px;
+  padding: 22px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  max-width: 650px;
+  margin: 20px auto;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* TITULOS */
+.seccion-taquilla h3 {
+  color: #a5e6b7;
+  font-size: 16px;
+  margin: 20px 0 10px;
+  font-weight: 700;
+}
+
+.seccion-taquilla h3:first-child {
+  margin-top: 0;
+}
+
+/* PRECIO DE ENTRADA */
+#precioEntrada {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  background: #0d1712;
+  color: #ffffff;
+  border: 1px solid #42634d;
+  border-radius: 9px;
+  font-size: 18px;
+  font-weight: bold;
+  outline: none;
+  transition: 0.2s;
+}
+
+#precioEntrada:focus {
+  border-color: #43d477;
+  box-shadow: 0 0 0 3px rgba(67, 212, 119, 0.15);
+}
+
+/* BOTON */
+.seccion-taquilla button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #24b85b, #168b42);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.seccion-taquilla button:hover {
+  background: linear-gradient(135deg, #36d875, #20a650);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(36, 184, 91, 0.25);
+}
+
+.seccion-taquilla button:active {
+  transform: scale(0.98);
+}
+
+#asistenciasPartidos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+  white-space: pre-line;
+}
+
+#asistenciasPartidos {
+  color: #d5e7da;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+#asistenciasPartidos:not(:empty) {
+  background: #0e1913;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+/* RESULTADOS */
+#resultadoAsistenciaTotal,
+#resultadoAsistencia,
+#precioUtilizado,
+#resultadoTaquilla,
+#capacidadEstadio {
+  background: #0d1912;
+  border: 1px solid #2c4635;
+  border-radius: 9px;
+  padding: 13px;
+  margin: 0;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* INGRESOS */
+#resultadoTaquilla {
+  color: #4ce58a;
+  font-size: 25px;
+  border-color: #278c50;
+  background: linear-gradient(135deg, #102b1c, #0d1912);
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .seccion-taquilla {
+    padding: 15px;
+    margin: 10px;
+  }
+
+  #asistenciasPartidos {
+    grid-template-columns: repeat(2, 1fr);
+    font-size: 11px;
+  }
+
+  #resultadoTaquilla {
+    font-size: 21px;
+  }
+}
+
+
+/* CONTENEDOR DEL ESTADIO */
+#estadioContainer {
+  background: linear-gradient(145deg, #17251e, #0e1712);
+  border: 1px solid #355541;
+  border-radius: 16px;
+  padding: 18px;
+  margin: 15px 0;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+#estadioContainer:hover {
+  border-color: #4bc878;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(40, 190, 90, 0.12);
+}
+
+/* NOMBRE DEL ESTADIO */
+#nombreEstadio {
+  color: #a8e8bb;
+  font-size: 21px;
+  font-weight: 800;
+  text-align: center;
+  margin: 0 0 15px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* IMAGEN DEL ESTADIO */
+#fotoEstadio {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 11px;
+  border: 1px solid #41634b;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+}
+
+/* ADAPTACIÓN PARA MÓVILES */
+@media (max-width: 480px) {
+  #estadioContainer {
+    padding: 12px;
+  }
+
+  #nombreEstadio {
+    font-size: 17px;
+  }
+
+  #fotoEstadio {
+    height: 180px;
+  }
+}
