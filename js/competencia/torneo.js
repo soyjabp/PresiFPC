@@ -14,8 +14,8 @@ let calendarioB2 = null;
 let mensajesPrimeraB = [];
 let tablaBModal = [];
 
-/*
-function simularTorneoB(semestre) {
+
+function simularTorneoB(semestreActual) {
  if (!equipoUsuario) {
     alert("⚠️ Debes seleccionar un equipo antes de iniciar la simulación.");
     return;
@@ -53,7 +53,7 @@ function simularTorneoB(semestre) {
   tablaB.sort((a, b) => b.pts - a.pts || (b.gf - b.gc) - (a.gf - a.gc));
 
   // Mostrar tabla del semestre en pantalla
-  mostrarTabla("tablaB", tablaB, `📊 Primera B - Semestre ${semestre} (${temporadaActual})`, true);
+  mostrarTabla("tablaB", tablaB, `📊 Torneo Betplay - ${temporadaActual}-${semestreActual}`, true);
 
   // Clasificados a cuadrangulares
   const clasificados = tablaB.slice(0, 8);
@@ -62,18 +62,18 @@ function simularTorneoB(semestre) {
   const campeon = simularCuadrangularesB(clasificados);
 
   // Guardar campeón según semestre
-  if (semestre === 1) {
+  if (semestreActual === 1) {
     campeonB1S[temporadaActual] = campeon;
   } else {
     campeonB2S[temporadaActual] = campeon;
   }
    actualizarHistorialB();
   //alert(`🏆 Campeón Primera B - Semestre ${semestre}: ${campeon}`);
-  agregarNotificacion(`🎉 ¡Felicidades!, La DIMAYOR felicita al Club: ${campeon} por ser Campeón de la Primera B - ${temporadaActual}-${semestre}`);
+  agregarNotificacion(`🎉 ¡Felicidades!, La DIMAYOR felicita al Club: ${campeon} por ser Campeón de la Primera B - ${temporadaActual}-${semestreActual}`);
   agregarTitulo(campeon, "B");
   mostrarPalmaresColombia();
  
-if (semestre === 1) {
+if (semestreActual === 1) {
   tablaB1 = tablaB;
 } else {
   tablaB2 = tablaB;
@@ -137,8 +137,8 @@ function simularCuadrangularesB(clasificados) {
   const finalistasB = [resultados.A[0], resultados.B[0]];
 
   // Mostrar cuadrangulares en pantalla
-   mostrarTabla("cuadrangularesB_A", resultados.A, "📊 Grupo A - Cuadrangulares B", false, [resultados.A[0].nombre]);
-   mostrarTabla("cuadrangularesB_B", resultados.B, "📊 Grupo B - Cuadrangulares B", false, [resultados.B[0].nombre]);
+   mostrarTabla("cuadrangularesB_A", resultados.A, "Torneo Betplay - Grupo A - Cuadrangulares", false, [resultados.A[0].nombre]);
+   mostrarTabla("cuadrangularesB_B", resultados.B, "Torneo Betplay - Grupo B - Cuadrangulares", false, [resultados.B[0].nombre]);
 
   return simularFinalB(finalistasB);
 }
@@ -196,9 +196,9 @@ function mostrarTablaHTML(tabla, titulo) {
   html += `</table>`;
   return html;
 }
-*/
 
 
+/*
 function prepararPartidoEnVivoB(local, visita) {
     const resultado = simularPartido(local, visita);
 
@@ -611,7 +611,7 @@ function mostrarTablaHTML(tabla, titulo) {
 
     return html;
 }
-
+*/
 
 
 // ==========================
