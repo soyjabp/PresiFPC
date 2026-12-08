@@ -89,9 +89,9 @@ if (division === "primera") {
   // ==========================
   // ⚽ SEGUNDA DIVISIÓN
   // ==========================
-  else if (division === "segunda") {
-    mensaje = "⚽ La hinchada valora el esfuerzo, pero sueña con volver o jugar la primera división.";
-  }
+  //else if (division === "segunda") {
+   // mensaje = "⚽ La hinchada valora el esfuerzo, pero sueña con volver o jugar la primera división.";
+  //}
 
   // ==========================
   // 🌀 FALLBACK
