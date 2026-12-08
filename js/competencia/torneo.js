@@ -178,7 +178,7 @@ function simularFinalB(finalistas) {
 
   // Mostrar en pantalla
   document.getElementById("finalB").innerHTML = `
-    <h3>🏆 Final - Primera B</h3>
+    <h3>🏆 Final - Torneo Betplay</h3>
     <p>${escudo1} ${equipo1.nombre} ${ida.golesA}-${ida.golesB} ${equipo2.nombre}${escudo2} (Ida)</p>
     <p>${escudo2} ${equipo2.nombre} ${vuelta.golesA}-${vuelta.golesB} ${equipo1.nombre}${escudo1} (Vuelta)</p>
     <h4>⭐ Campeón: ${escudoCampeon} ${campeon}</h4>
@@ -662,7 +662,7 @@ function simularAscensoRealista() {
   }
 
   // 📊 Mostrar en pantalla la tabla anual de la B
-  mostrarTabla("segunda", tablaAscenso, `📊 Primera B - Reclasificación - ${temporadaActual}`, false, equiposQueAscienden);
+  mostrarTabla("segunda", tablaAscenso, `📊 Torneo Betplay - Reclasificación - ${temporadaActual}`, false, equiposQueAscienden);
 
 // 🔼 Si la asamblea aprobó aumentar equipos, suben más clubes (sin duplicar)
 if (numeroAscensosExtra > 0) {
