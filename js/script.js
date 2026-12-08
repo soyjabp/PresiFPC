@@ -1320,7 +1320,6 @@ function descenso() {
   // ✄1�7 Fin del semestre 1
   if (semestreActual < 2) {
     semestreActual++;
-    actualizarTemporada();
     campeon1S = obtenerCampeonSemestre(); // Guardar campeón 1S
     alert("Fin del semestre 1. Ahora puedes simular el segundo semestre.");
     simularCopaColombiaNuevoFormato();
@@ -1447,7 +1446,6 @@ simularLibertadores();
   // 🧹 Reset
   semestreActual = 1;
   temporadaActual++;
-  actualizarTemporada();
   tablaAnual = {};
   descensoPendiente = false;
   actividadSemestreUsada = false;
