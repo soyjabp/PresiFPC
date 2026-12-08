@@ -15,7 +15,7 @@ let mensajesPrimeraB = [];
 let tablaBModal = [];
 
 
-function simularTorneoB(semestreActual) {
+function simularTorneoB(semestre) {
  if (!equipoUsuario) {
     alert("⚠️ Debes seleccionar un equipo antes de iniciar la simulación.");
     return;
@@ -53,7 +53,7 @@ function simularTorneoB(semestreActual) {
   tablaB.sort((a, b) => b.pts - a.pts || (b.gf - b.gc) - (a.gf - a.gc));
 
   // Mostrar tabla del semestre en pantalla
-  mostrarTabla("tablaB", tablaB, `📊 Torneo Betplay - ${temporadaActual}-${semestreActual}`, true);
+  mostrarTabla("tablaB", tablaB, `📊 Torneo Betplay - ${temporadaActual}-${semestre}`, true);
 
   // Clasificados a cuadrangulares
   const clasificados = tablaB.slice(0, 8);
@@ -62,7 +62,7 @@ function simularTorneoB(semestreActual) {
   const campeon = simularCuadrangularesB(clasificados);
 
   // Guardar campeón según semestre
-  if (semestreActual === 1) {
+  if (semestre === 1) {
     campeonB1S[temporadaActual] = campeon;
   } else {
     campeonB2S[temporadaActual] = campeon;
@@ -73,7 +73,7 @@ function simularTorneoB(semestreActual) {
   agregarTitulo(campeon, "B");
   mostrarPalmaresColombia();
  
-if (semestreActual === 1) {
+if (semestre === 1) {
   tablaB1 = tablaB;
 } else {
   tablaB2 = tablaB;
