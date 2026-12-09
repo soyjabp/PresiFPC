@@ -1324,6 +1324,7 @@ function descenso() {
     alert("Fin del semestre 1. Ahora puedes simular el segundo semestre.");
     simularCopaColombiaNuevoFormato();
     abrirModalEconomico();
+    evaluarMoralHinchada();
     procesarSemestrePatrocinio();
     procesarSemestreMarca();
     yaVendioCamisetas = false;
@@ -1335,6 +1336,7 @@ function descenso() {
 
   //Fin de temporada (semestre 2)
   campeon2S = obtenerCampeonSemestre(); // Guardar campeón 2S
+  evaluarMoralHinchada();
   procesarSemestrePatrocinio();
   procesarSemestreMarca();
   cobrarCuotaPrestamo();
