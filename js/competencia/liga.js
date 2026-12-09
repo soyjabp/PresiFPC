@@ -1263,8 +1263,6 @@ mensajesSimulacion.push({
     vuelta,
     campeon
 };
-   
-evaluarMoralHinchada();
 actualizarFuerzaUI(); 
 simularMercadoFichajesNuevo() ;
 generarMensajeSemestralDT();
