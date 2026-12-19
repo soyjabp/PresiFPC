@@ -7,7 +7,7 @@ let palmaresEquipos = {
   "América": { ligas: 15, B:1},
   "Cali": { ligas: 10, copas: 1, superligas:1},
   "Junior": { ligas: 12, copas: 2, superligas:2},
-  "Santa Fe": { ligas: 10, copas: 2, superligas:5},
+  "Santa Fe": { ligas: 11, copas: 2, superligas:5},
   "Tolima": { ligas: 3, copas: 1, superligas:1, B:1},
   "Medellín": { ligas: 6, copas: 3},
   "Once Caldas": { ligas: 4, copas: 1 , libertadores:1},
@@ -30,7 +30,6 @@ let palmaresEquipos = {
   "Unicosta": { B:1},
   "Centauros V.": { B:1},
   "Uniautonoma": { B:1},
-  "CA Boca Jrs": { copas: 1},
 
   "Independiente": { libertadores:7},
   "Boca": { libertadores:6},
