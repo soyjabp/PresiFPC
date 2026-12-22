@@ -18,7 +18,7 @@
 
 .card-palmares .trofeos {
   display: grid;
-  grid-template-columns: repeat(8, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 2px;
   align-items: center;
 }
@@ -28,10 +28,14 @@
 }
 
 .icono-trofeo {
-  width: 28px;
+  width: 26px;
   height: 28px;
 }
 
+.icono-trofeo-s {
+  width: 20px;
+  height: 28px;
+}
 
 /*superliga */
 #superliga{
