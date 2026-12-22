@@ -26,6 +26,7 @@ let ligasGanadasPorUsuario = 0;
 let copasGanadasPorUsuario = 0;
 let superligasGanadasPorUsuario = 0;
 let libertadoresGanadasPorUsuario = 0;
+let torneoGanadosPorUsuario = 0;
 let primerabGanadasPorUsuario = 0;
 let divisionJugador = "";
 let fuerzaJugador = 0;
@@ -132,7 +133,8 @@ const equiposRefundables = [
   "Lanceros B.",
   "P.Casanare",
   "Oro Negro",
-  "Bajo Cauca"
+  "Bajo Cauca",
+  "Boca Jrs Cali"
 ];
 
 
