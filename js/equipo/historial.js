@@ -158,6 +158,7 @@ LIGA: ${ligasGanadasPorUsuario}
 COPA: ${copasGanadasPorUsuario}
 SUPERLIGA: ${superligasGanadasPorUsuario}
 LIBERTADORES: ${libertadoresGanadasPorUsuario}
+TORNEO: ${torneoGanadosPorUsuario}
 PRIMERA B: ${primerabGanadasPorUsuario}
 ==============================
 
