@@ -18,74 +18,69 @@ const estadiosEquipos = {
 
    "B.Chico": { nombre: "La Independencia", foto: "img/estadios/independencia.png", capacidad: 20000 },
    "Patriotas": { nombre: "La Independencia", foto: "img/estadios/independencia.png", capacidad: 20000 },
-   "Lanceros B.": { nombre: "La Independencia", foto: "img/estadios/independencia.png", capacidad: 20000 },
-
-   "A.Petrolera": { nombre: "Daniel Villa Zapata", foto: "img/estadios/villazapata.png", capacidad: 10400 },
-   "Oro Negro": { nombre: "Daniel Villa Zapata", foto: "img/estadios/villazapata.png", capacidad: 10400 },
-
-   "Junior": { nombre: "Metropolitano", foto: "img/estadios/metro.png", capacidad: 46700 },
-
-   "Llaneros": { nombre: "Bello Horizonte", foto: "img/estadios/villavicencio.png", capacidad: 15000 },
-   "Centauros V.": { nombre: "Bello Horizonte", foto: "img/estadios/villavicencio.png", capacidad: 15000 },
-
-   "Alianza": { nombre: "Armando Maestre Pavajeau", foto: "img/estadios/maestre.png", capacidad: 11500 },
-   "Valledupar": { nombre: "Armando Maestre Pavajeau", foto: "img/estadios/maestre.png", capacidad: 11500 },
 
    "Inter Palmira": { nombre: "Francisco Rivera Escobar", foto: "img/estadios/rivera.png", capacidad: 15300 },
    "IVC": { nombre: "Francisco Rivera Escobar", foto: "img/estadios/rivera.png", capacidad: 15300 },
    "Orsomarso": { nombre: "Francisco Rivera Escobar", foto: "img/estadios/rivera.png", capacidad: 15300 },
 
-   "Barranquilla": { nombre: "Romelio Martinez", foto: "img/estadios/romelio.png", capacidad: 8600 },
-   "Unicosta": { nombre: "Romelio Martinez", foto: "img/estadios/romelio.png", capacidad: 8600 },
-
    //Estadios con equipo Unico
+   "Junior": { nombre: "Metropolitano", foto: "img/estadios/metro.png", capacidad: 46700 },
+   "Llaneros": { nombre: "Bello Horizonte", foto: "img/estadios/villavicencio.png", capacidad: 15000 },
+   "Alianza": { nombre: "Armando Maestre Pavajeau", foto: "img/estadios/maestre.png", capacidad: 11500 },
+   "Barranquilla": { nombre: "Romelio Martinez", foto: "img/estadios/romelio.png", capacidad: 8600 },
    "Bucaramanga": { nombre: "Americo Montanini", foto: "img/estadios/americo.png", capacidad: 25000 },
-
    "Cali": { nombre: "Deportivo Cali", foto: "img/estadios/cali.png", capacidad: 42000 },
-
    "Tolima": { nombre: "Manuel Murillo Toro", foto: "img/estadios/mamut.png", capacidad: 30000 },
-
    "Águilas": { nombre: "Cincuentenario", foto: "img/estadios/cincuentenario.png", capacidad: 4000 },
-
    "Once Caldas": { nombre: "Palogrande", foto: "img/estadios/palogrande.png", capacidad: 35850 },
-
    "Pereira": { nombre: "Hernán Ramírez Villegas", foto: "img/estadios/ramirez.png", capacidad: 30300 },
-
    "Envigado": { nombre: "Polideportivo Sur", foto: "img/estadios/polideportivo.png", capacidad: 14000 },
-
    "U.Magdalena": { nombre: "Sierra Nevada", foto: "img/estadios/nevada.png", capacidad: 16000 },
-
    "Cucuta": { nombre: "General Santander", foto: "img/estadios/general.png", capacidad: 42000 },
-
    "Quindio": { nombre: "Centenario de Armenia", foto: "img/estadios/centenario.png", capacidad: 20700 },
-
    "Pasto": { nombre: "Departamental Libertad", foto: "img/estadios/departamental.png", capacidad: 20660 },
-
    "R.Cundinamarca": { nombre: "Municipal de Mosquera", foto: "img/estadios/mosquera.png", capacidad: 5440 },
-
    "Real Cartagena": { nombre: "Jaime Moron", foto: "img/estadios/moron.png", capacidad: 16000 },
-
    "Jaguares": { nombre: "Jaraguay", foto: "img/estadios/jaraguay.png", capacidad: 12000 },
-
    "R.Santander": { nombre: "Villa Concha", foto: "img/estadios/concha.png", capacidad: 5500 },
-
    "Leones": { nombre: "Metropolitano de Itagüí", foto: "img/estadios/ditaires.png", capacidad: 12000 },
-
    "Bogotá": { nombre: "Olaya Herrera", foto: "img/estadios/olaya.png", capacidad: 2500 },
 
-   "P.Casanare": { nombre: "Santiago Atalayas", foto: "img/estadios/atalayas.png", capacidad: 10000 },
-
-   "Huila": { nombre: "Plazas Alcid", foto: "img/estadios/gpa.png", capacidad: 12000 }
+   "Equipo Azul":{nombre: "Equipo Azul", foto: "img/estadios/generico.png", capacidad: 5000},
+   "Uniautonoma": { nombre: "Uniautonoma", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "A.Aracataca": { nombre: "A.Aracataca", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Fiorentina": { nombre: "Fiorentina", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Baranoa FC": { nombre: "Baranoa FC", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Maracaneiros": { nombre: "Maracaneiros", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Total Soccer": { nombre: "Total Soccer", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "U.Popayán": { nombre: "U.Popayán", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Zarzal FC": { nombre: "Zarzal FC", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Atl.Tumaco": { nombre: "Atl.Tumaco", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Real Abogados": { nombre: "Real Abogados", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Balon PP": { nombre: "Balon PP", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Lyon FC": { nombre: "Lyon FC", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Tigres DQ": { nombre: "Tigres DQ", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Aston Huila": { nombre: "Aston Huila", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Cucuta FC": { nombre: "Cucuta FC", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "A.Petrolera": { nombre: "A.Petrolera", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Cortuluá": { nombre: "Cortuluá", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Valledupar": { nombre: "Valledupar", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Unicosta": { nombre: "Unicosta", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Expreso Rojo": { nombre: "Expreso Rojo", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "R.Sincelejo": { nombre: "R.Sincelejo", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Huila": { nombre: "Huila", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Centauros V.": { nombre: "Centauros V.", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Lanceros B.": { nombre: "Lanceros B.", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "P.Casanare": { nombre: "P.Casanare", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Oro Negro": { nombre: "Oro Negro", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Bajo Cauca": { nombre: "Bajo Cauca", foto: "img/estadios/generico.png", capacidad: 5000 },
+   "Boca Jrs Cali": { nombre: "Boca Jrs Cali", foto: "img/estadios/generico.png", capacidad: 5000 }
 };
 
 
 function mostrarEstadio(nombreEquipo) {
-  const estadio = estadiosEquipos[nombreEquipo] || {
-    nombre: "Estadio de futbol",
-    foto: "img/estadios/generico.png",
-    capacidad: 5000
-  };
-
+  const estadio = estadiosEquipos[nombreEquipo]
+   
   document.getElementById("nombreEstadio").innerText = estadio.nombre;
   document.getElementById("fotoEstadio").src = estadio.foto;
   document.getElementById("capacidadEstadio").innerText = estadio.capacidad > 0 ? estadio.capacidad.toLocaleString() : "N/D";
