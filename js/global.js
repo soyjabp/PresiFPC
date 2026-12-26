@@ -981,7 +981,7 @@ function refundarClub() {
   // 2️⃣ Agregar nuevo equipo refundado
   equiposTercera.push({
     nombre: equipoNuevo,
-    fuerza: 55
+    fuerza: 45
   });
 
   equiposB = [...equiposTercera];
