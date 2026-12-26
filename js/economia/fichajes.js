@@ -10,7 +10,8 @@ function simularMercadoFichajesNuevo() {
 
   const todosLosEquipos = [
   ...equiposPrimera.map(e => e.nombre),
-  ...equiposSegunda.map(e => e.nombre)
+  ...equiposSegunda.map(e => e.nombre),
+  ...equiposTercera.map(e => e.nombre)
 ];
 
 const equiposVendedores = [
