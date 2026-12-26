@@ -112,6 +112,8 @@ else if (division === "segunda") {
     mensaje = "🚨 La situación deportiva es preocupante. La Junta Directiva ha recibido fuertes críticas de los aficionados, quienes cuestionan la gestión de la institución. La Presidencia deberá asumir responsabilidades y tomar decisiones importantes para cambiar el rumbo del club. (-2)";
     modificarFuerzaEquipo(-2);
   }
+} else{
+  mensaje = "Un solo objetivo: ¡el ascenso! Metan huevo y corazón, que la tribuna los lleva en hombros hasta la B.";
 }
 
   agregarNotificacion(mensaje);
