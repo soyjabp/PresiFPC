@@ -1185,7 +1185,7 @@ campeonesLigaPorTemporada[temporadaActual][tagSem] = campeon;
     document.getElementById("titulos").innerText = `Liga: ${ligasGanadasPorUsuario}`;
 
     if (ligasGanadasPorUsuario === 13) {
-      alert("🎉 🏆Felicidades! Has ganado 13 titulos y recibes el premio Gabriel Ochoa Uribe");
+      agregarNotificacion("🎉 🏆Felicidades! Has ganado 13 titulos y recibes el premio Gabriel Ochoa Uribe");
     }
   }
 
@@ -1199,16 +1199,16 @@ campeonesLigaPorTemporada[temporadaActual][tagSem] = campeon;
   // 馃摙 Alertas por racha consecutiva
   switch (equiposConsecutivos[campeon]) {
     case 2:
-      alert(`🚨 ¡${campeon} es Bicampeón! 🏆🏆`);
+      agregarNotificacion(`🚨 La Dimayor felicita al club: ${campeon} por conquistar el Bicampeonato. ¡Enhorabuena, bicampeones! 🏆🏆`);
       break;
     case 3:
-      alert(`🚨 ¡${campeon} es Tricampeón! 🏆🏆🏆`);
+      agregarNotificacion(`🚨 La Dimayor felicita al club: ${campeon} por conquistar el Tricampeonato. ¡Enhorabuena, tricampeones! 🏆🏆🏆`);
       break;
     case 4:
-      alert(`🚨 ¡${campeon} es Tetracampeón! 🏆🏆🏆🏆`);
+      agregarNotificacion(`🚨 La Dimayor felicita al club: ${campeon} por conquistar el Tetracampeonato. ¡Enhorabuena, tetracampeones! 🏆🏆🏆🏆`);
       break;
     case 5:
-      alert(`🚨 ¡${campeon} es Pentacampeon! 🏆🏆🏆🏆🏆`);
+      agregarNotificacion(`🚨 La Dimayor felicita al club: ${campeon} por conquistar el Pentacampeonato. ¡Enhorabuena, pentacampeones! 🏆🏆🏆🏆🏆`);
       break;
   }
 
